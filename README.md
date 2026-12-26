@@ -510,5 +510,5 @@ The project applies security-oriented testing principles to LLM-powered QA syste
 
 ## License
 
-No license file is currently included in this repository.
+This project is licensed under the [MIT License](LICENSE).
 
